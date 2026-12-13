@@ -1,8 +1,8 @@
 package uvm;
 
-import java.awt.;
+import java.awt.*;
 import java.util.Random;
-import javax.swing.;
+import javax.swing.*;
 
 public class Obstaculo {
     private int x;
