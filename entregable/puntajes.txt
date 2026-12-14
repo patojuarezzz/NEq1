@@ -1,2 +1,4 @@
 peek:310
 angel:510
+PATO:200
+EL PEPE:1070
